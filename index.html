@@ -1,10 +1,198 @@
 <!DOCTYPE html>
 <html lang="ru">
   <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Аукцион вещей, в которые никто не верил">
     <title>Оно тебе надо — аукцион вещей, в которые никто не верил</title>
+    <link rel="stylesheet" href="./fonts/fonts.css">
+    <link rel="stylesheet" href="./styles/global.css">
+    <link rel="stylesheet" href="./styles/style.css">
   </head>
-  <body></body>
+  <body>
+    <header class="header">
+      <nav class="header__menu" aria-label="Основная навигация">
+        <ul class="header__links-list">
+          <li class="header__links-list-item header__links-list-item_no-bullit">
+            <a class="header__link header__link_active" href="#top">главная</a>
+          </li>
+          <li class="header__links-list-item">
+            <a class="header__link" href="#lots">посмотреть лоты</a>
+          </li>
+          <li class="header__links-list-item">
+            <a class="header__link" href="#about">об аукционе</a>
+          </li>
+        </ul>
+      </nav>
+
+      <a class="header__logo" href="#top" aria-label="Оно тебе надо — на главную">
+        <img
+          class="header__logo-image"
+          src="./images/logo-black.svg"
+          alt="Оно тебе надо"
+        >
+      </a>
+
+      <address class="address header__address">
+        <a href="tel:+99995555555">+9 999 555 5555</a>
+        <a href="mailto:info@sobaka.ge">info@sobaka.ge</a>
+        <span>наб. Принсенграхт 263–265, Амстердам</span>
+      </address>
+    </header>
+
+    <main id="top">
+      <section class="cover" aria-labelledby="cover-title">
+        <div class="overlay" aria-hidden="true"></div>
+        <h1 class="cover__title" id="cover-title">
+          <span class="aligned-text aligned-text_left">
+            О<span class="letter-spacing-extended">НО</span>
+          </span>
+          <span class="aligned-text aligned-text_center">ТЕБЕ</span>
+          <span class="aligned-text aligned-text_right">
+            НАД<span class="no-letter-spacing">О</span>
+          </span>
+        </h1>
+        <div class="cover__description">
+          <p class="cover__description-text">
+            Аукцион вещей, в которые никто не верил
+          </p>
+          <button class="bet-button" type="button">Сделать ставку</button>
+        </div>
+      </section>
+
+      <section class="lots" id="lots" aria-labelledby="lots-heading">
+        <h2 class="lots__heading" id="lots-heading">Лоты</h2>
+        <ul class="lots__card-list">
+          <li class="lots__card-list-item">
+            <a class="card-link" href="#about">
+              <article class="card card_type_film">
+                <div class="overlay" aria-hidden="true"></div>
+                <h3 class="card__title">
+                  Фильм режиссёра, который бросил киношколу
+                </h3>
+                <p class="card__text">
+                  Он ушёл с первой лекции. Какой была бы ваша ставка, если бы вы
+                  не знали, что режиссёр — Пол Томас Андерсон?
+                </p>
+              </article>
+            </a>
+          </li>
+          <li class="lots__card-list-item">
+            <a class="card-link" href="#about">
+              <article class="card card_type_book">
+                <div class="overlay" aria-hidden="true"></div>
+                <h3 class="card__title">
+                  Книга, где описан один скучный день из жизни рекламного агента
+                </h3>
+                <p class="card__text">
+                  Почти тысяча страниц, необычный язык и один день в Дублине.
+                  История переплетается с античным эпосом. Вы бы сделали ставку
+                  на роман Джеймса Джойса?
+                </p>
+              </article>
+            </a>
+          </li>
+          <li class="lots__card-list-item">
+            <a class="card-link" href="#about">
+              <article class="card card_type_picture">
+                <div class="overlay" aria-hidden="true"></div>
+                <h3 class="card__title">
+                  Картина, которую мог бы повторить даже ребёнок
+                </h3>
+                <p class="card__text">
+                  Линия, круг и несколько цветных пятен — на первый взгляд всё
+                  просто. Но это работа Василия Кандинского. Сколько бы вы за
+                  неё предложили?
+                </p>
+              </article>
+            </a>
+          </li>
+        </ul>
+        <a class="lots__look-more-link" href="#about">посмотреть больше</a>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div class="about__column about__column_logo">
+          <div class="about__logo">
+            <img
+              class="about__logo-image"
+              src="./images/logo-white.svg"
+              alt="Логотип Оно тебе надо"
+            >
+          </div>
+        </div>
+        <div class="about__column about__column_content">
+          <h2 class="about__title" id="about-title">Об аукционе</h2>
+          <div class="about__text">
+            <p>
+              Здесь не продают привычные предметы роскоши. На торги попали
+              странные, простые и когда-то непонятые вещи: дневник подростка,
+              необычная книга или картина, которую будто мог нарисовать ребёнок.
+              Кому они нужны?
+            </p>
+            <p>
+              Эти работы критиковали, не принимали и считали неудачными, но их
+              создатели продолжали верить в них. Теперь без них трудно представить
+              современную культуру. Мы собрали истории вещей, в которые когда-то
+              почти никто не верил.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <address class="address footer__address">
+        <a href="tel:+99995555555">+9 999 555 5555</a>
+        <a href="mailto:info@sobaka.ge">info@sobaka.ge</a>
+        <span>наб. Принсенграхт 263–265, Амстердам</span>
+      </address>
+
+      <nav class="footer__menu" aria-label="Навигация в подвале">
+        <ul class="footer__menu-list">
+          <li class="footer__menu-list-item">
+            <a class="footer__menu-link footer__menu-link_active" href="#top">
+              главная
+            </a>
+          </li>
+          <li class="footer__menu-list-item">
+            <a class="footer__menu-link" href="#lots">посмотреть лоты</a>
+          </li>
+          <li class="footer__menu-list-item">
+            <a class="footer__menu-link" href="#about">об аукционе</a>
+          </li>
+        </ul>
+      </nav>
+
+      <ul class="footer__social-list" aria-label="Социальные сети">
+        <li class="footer__social-list-item">
+          <a
+            class="footer__social-link"
+            href="https://youtube.com/"
+            aria-label="YouTube"
+          >
+            <img class="footer__social-icon" src="./images/yt.svg" alt="">
+          </a>
+        </li>
+        <li class="footer__social-list-item">
+          <a
+            class="footer__social-link"
+            href="https://vk.com/"
+            aria-label="ВКонтакте"
+          >
+            <img class="footer__social-icon" src="./images/vk.svg" alt="">
+          </a>
+        </li>
+        <li class="footer__social-list-item">
+          <a
+            class="footer__social-link"
+            href="https://pinterest.com/"
+            aria-label="Pinterest"
+          >
+            <img class="footer__social-icon" src="./images/pinterest.svg" alt="">
+          </a>
+        </li>
+      </ul>
+    </footer>
+  </body>
 </html>
